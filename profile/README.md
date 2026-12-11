@@ -1,4 +1,6 @@
 
+<a href="https://dearby.wid.io.kr/" target="_blank"><img src="https://github.com/user-attachments/assets/9b7cff69-d47b-4fdc-933f-52f350ee12b2" alt="대체 텍스트" width="150">Dearby 웹페이지</a>    
+<a href="https://admin.dearby.wid.io.kr/" target="_blank"><img src="https://github.com/user-attachments/assets/9b7cff69-d47b-4fdc-933f-52f350ee12b2" alt="대체 텍스트" width="150">Dearby 어드민페이지</a>  
 <img width="5457" height="7717" alt="image" src="https://github.com/user-attachments/assets/fd586fd5-dacc-400e-b936-10e8ac4c8f40" />
 
 <!--
